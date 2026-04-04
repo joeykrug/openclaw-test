@@ -1,1 +1,1 @@
-Sonnet billing test 2 passed
+Sonnet billing test 3 passed
