@@ -1,1 +1,1 @@
-Test T8 passed
+Sonnet billing test 5 passed
